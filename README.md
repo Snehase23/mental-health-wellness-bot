@@ -1,4 +1,4 @@
-# 🧠 Mental Wellness Support Bot
+# 🧠 Mental Health Wellness Support Bot
 
 A Streamlit-based AI web application powered by RAG (Retrieval-Augmented Generation) that offers compassionate mental health support using real-world, research-backed content from the **CAPS Getting Unstuck Workbook**. Designed with love to assist users in reducing anxiety, calming their minds, and staying mentally resilient — one gentle click at a time 💚
 
@@ -8,7 +8,7 @@ A Streamlit-based AI web application powered by RAG (Retrieval-Augmented Generat
 
 ### 🗨️ AI-Powered Mental Health Support (RAG-based)
 - Users can type personal mental health-related queries.
-- Uses **HuggingFace Embeddings + FAISS + LangChain** to retrieve answers from a PDF workbook.
+- Uses **HuggingFace Embeddings + ChromaDB + LangChain** to retrieve answers from a PDF workbook.
 - Built with a RAG pipeline to ensure contextual, reliable responses.
 
 ### 🌟 Motivation Corner
@@ -112,3 +112,4 @@ This project is a tribute to mental wellness, emotional healing, and AI for good
 
 S E SNEHA
 NeuroSpark-AI Internship
+[LinkedIn](https://linkedin.com/in/snehaelango-736744357)
